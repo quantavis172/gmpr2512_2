@@ -213,6 +213,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc97b8f736e5feb4a913331058febcd2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScoreForGameManager
+  gameState: {fileID: 11400000, guid: c3b18c4f98419f440bad2c1325641b8c, type: 2}
 --- !u!1 &963312568
 GameObject:
   m_ObjectHideFlags: 0
@@ -379,6 +380,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc97b8f736e5feb4a913331058febcd2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScoreForGameManager
+  gameState: {fileID: 11400000, guid: c3b18c4f98419f440bad2c1325641b8c, type: 2}
 --- !u!4 &1557040893
 Transform:
   m_ObjectHideFlags: 0

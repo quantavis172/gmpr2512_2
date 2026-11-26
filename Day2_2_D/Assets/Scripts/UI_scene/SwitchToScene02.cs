@@ -7,7 +7,7 @@ using UnityEngine.UIElements;
 public class SwitchToScene02 : MonoBehaviour
 {
 
-    Button _scoreButton;
+    Button _bigButton;
     //public UnityEngine.UI.Button changeButton;
     //public int number;
 
@@ -16,12 +16,12 @@ public class SwitchToScene02 : MonoBehaviour
     private void OnEnable()
     {
         VisualElement root = GetComponent<UIDocument>().rootVisualElement;
-        _scoreButton = root.Q<Button>("ChangeToScene02");
+        _bigButton = root.Q<Button>("bigButton");
         
 
-        if(_scoreButton != null)
+        if(_bigButton != null)
         {
-            _scoreButton.clicked += IncrementScore;
+            _bigButton.clicked += OpenScene02;
         }
 
 
@@ -33,16 +33,16 @@ public class SwitchToScene02 : MonoBehaviour
     }
     private void OnDisable()
     {
-        if(_scoreButton != null)
+        if(_bigButton != null)
         {
-            _scoreButton.clicked -= IncrementScore;
+            _bigButton.clicked -= OpenScene02;
         }
     }
 
-    void IncrementScore()
+    void OpenScene02()
     {
         Debug.Log("Button Clicked");
-        SceneManager.LoadScene("Level01");
+        SceneManager.LoadScene("SpaceInvader");
     }
 
 

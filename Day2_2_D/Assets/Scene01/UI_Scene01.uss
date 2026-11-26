@@ -1,12 +1,11 @@
-VisualElement {}
+VisualElement {
+}
 
-
-
-.changeToScene02Button {
+.bigButton {
     width: 200px;
     height: 60px;
-    border-radius: 24px;        /* more rounded */
-    background-color: #2ecc71;  /* green */
+    border-radius: 24px;
+    background-color: rgb(46, 204, 113);
     color: white;
     font-size: 20px;
     unity-font-style: bold;
@@ -15,10 +14,12 @@ VisualElement {}
     border-width: 0;
 }
 
-.changeToScene02Button:hover {
-    background-color: #58d68d;  /* lighter green on hover */
+.bigButton:hover {
+    background-color: rgb(88, 214, 141);
+    color: rgb(117, 255, 94);
 }
 
-.changeToScene02Button:active {
-    background-color: #27ae60;  /* darker green on click */
+.bigButton:active {
+    background-color: rgb(39, 174, 96);
+    color: rgb(17, 245, 2);
 }

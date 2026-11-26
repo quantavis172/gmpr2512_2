@@ -2,25 +2,20 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UIElements;
 
-
-
-public class ScoreForGameManager : MonoBehaviour
+public class GameManager : MonoBehaviour
 {
+    [SerializeField] GameState gameState;
 
-  
-    //public UnityEngine.UI.Button changeButton;
-    //public int number;
-
-
-    private void Start()
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
     {
-        if(SceneManager.GetActiveScene(.name)== "Scene01")
+        if (SceneManager.GetActiveScene().name == "Scene01")
         {
-            gameState = 0;
+            gameState.score = 0;
         }
+
+        UpdateScore();
     }
-
-
 
     [SerializeField] Button _scoreButton;
     [SerializeField] Label _scoreText;
@@ -36,13 +31,12 @@ public class ScoreForGameManager : MonoBehaviour
             _scoreButton.clicked += IncrementScore;
         }
 
-
-
-
-
-
-
+        //if (_scoreText != null)
+        //{
+        //    _scoreText.text = gameState.score.ToString();
+        //}
     }
+
     private void OnDisable()
     {
         if (_scoreButton != null)
@@ -53,27 +47,19 @@ public class ScoreForGameManager : MonoBehaviour
 
     void IncrementScore()
     {
-       
-
-
-     gameState.score++;
-   
-
-
+        gameState.score++;
         if (_scoreText != null)
         {
-            _scoreText.value = gameState.score.ToString();
+            UpdateScore();
         }
- 
     }
-     void UpdateScore()
+
+    void UpdateScore()
     {
-        
-
-
-
+        if (_scoreText != null)
+        {
+            _scoreText.text = gameState.score.ToString();
+        }
     }
-
-
 
 }
