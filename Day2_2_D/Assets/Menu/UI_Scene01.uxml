@@ -1,0 +1,9 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Scene01/UI_Scene01.uss?fileID=7433441132597879392&amp;guid=cb20bcb224d59284f89c0161f1b8ba5d&amp;type=3#UI_Scene01"/>
+    <ui:Label text="0&#10;" enable-rich-text="true" name="ScoreText" style="position: absolute; height: 146px; width: 439px; top: 75px; left: 32px; font-size: 50px; color: rgb(255, 255, 255); -unity-text-outline-color: rgb(0, 0, 0);"/>
+    <ui:Button text="Score&#10;" enabled="true" name="ScoreButton" class="ChangeToScene02Button" style="position: absolute; top: 37px; left: 27px; height: 43px; width: 148px; font-size: 40px; color: rgb(0, 0, 0);"/>
+    <ui:Button text="Press to Start" name="bigButton" style="height: 127px; width: 335px; font-size: 50px; position: absolute; top: 55%; left: 50%; translate: -45% 53px;"/>
+    <ui:Label text="Space Attackers" name="Title" style="position: absolute; top: 20%; left: 50%; width: 309px; height: 234px; font-size: 90px; color: rgb(213, 29, 36); -unity-font-definition: url(&quot;project://database/Assets/UI%20Toolkit/UnityThemes/UnityDefaultRuntimeTheme.tss?fileID=2230732570650464555&amp;guid=4bcf2e31cde0cdd49a63cf6a4e08c970&amp;type=3#NotInter-Regular&quot;); translate: -105% 0;"/>
+    <ui:Label text="Fight of the Evil Alien Horde!&#10;" name="Message" style="position: absolute; top: 35%; left: 45%; font-size: 40px; translate: -25% 0;"/>
+    <ui:Label text="Lives: 3&#10;" name="LivesText" style="position: absolute; top: 13px; left: 1228px; translate: 318% 0; -unity-font-style: normal; font-size: 33px;"/>
+</ui:UXML>

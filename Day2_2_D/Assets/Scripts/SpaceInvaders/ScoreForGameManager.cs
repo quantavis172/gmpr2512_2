@@ -2,9 +2,12 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UIElements;
 
-public class GameManager : MonoBehaviour
+public class ScoreForGameManager : MonoBehaviour
 {
     [SerializeField] GameState gameState;
+
+
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -18,13 +21,21 @@ public class GameManager : MonoBehaviour
     }
 
     [SerializeField] Button _scoreButton;
+  
     [SerializeField] Label _scoreText;
+    [SerializeField] Label _livesText;
+
+
+
 
     private void OnEnable()
     {
         VisualElement root = GetComponent<UIDocument>().rootVisualElement;
         _scoreButton = root.Q<Button>("ScoreButton");
         _scoreText = root.Q<Label>("ScoreText");
+        _livesText = root.Q<Label>("LivesText");
+
+
 
         if (_scoreButton != null)
         {
@@ -35,6 +46,7 @@ public class GameManager : MonoBehaviour
         //{
         //    _scoreText.text = gameState.score.ToString();
         //}
+        UpdateScore();
     }
 
     private void OnDisable()
@@ -59,6 +71,12 @@ public class GameManager : MonoBehaviour
         if (_scoreText != null)
         {
             _scoreText.text = gameState.score.ToString();
+        }
+
+        if (_livesText != null)
+        {
+            _livesText.text = "Lives: " + gameState.lives;
+          //  _livesText.text = "TEST";
         }
     }
 

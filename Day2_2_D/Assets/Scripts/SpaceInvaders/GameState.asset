@@ -12,3 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 67a5118991c5cb54fb12e5e6aedb974d, type: 3}
   m_Name: GameState
   m_EditorClassIdentifier: Assembly-CSharp::GameState
+  score: 0
+  lives: 2
+  playerWon: 0
