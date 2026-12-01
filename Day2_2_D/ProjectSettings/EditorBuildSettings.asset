@@ -12,6 +12,9 @@ EditorBuildSettings:
     path: Assets/Scenes/Day2.unity
     guid: 197ae9683b8bae546af9d855740f76a3
   - enabled: 1
+    path: Assets/Scenes/Scene01.unity
+    guid: 22ab8fd1d9083a049a6a71a8fc1d2344
+  - enabled: 1
     path: Assets/Scenes/SpaceInvader.unity
     guid: 0698b5f0ec8ddce419fc29c880e9bb2a
   m_configObjects:

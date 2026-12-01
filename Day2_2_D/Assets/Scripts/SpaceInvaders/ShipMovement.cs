@@ -131,6 +131,7 @@ public class ShipMovement : MonoBehaviour
         {
             gameObject.SetActive(false);
 
+            //get rid of lives
             gameState.lives -= 1;
         }
     }
