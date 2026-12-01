@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class Target : MonoBehaviour
 {
@@ -104,5 +105,13 @@ public class Target : MonoBehaviour
                 }
             }
         }
+        if (bottomRow.Count == 0)
+        {
+            SceneManager.LoadScene("Scene01");
+        }
     }
+
+
+
+
 }
