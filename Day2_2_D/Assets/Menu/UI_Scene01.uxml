@@ -1,5 +1,6 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
-    <Style src="project://database/Assets/Scene01/UI_Scene01.uss?fileID=7433441132597879392&amp;guid=cb20bcb224d59284f89c0161f1b8ba5d&amp;type=3#UI_Scene01"/>
+    <Style src="project://database/Assets/Menu/UI_Scene01.uss?fileID=7433441132597879392&amp;guid=cb20bcb224d59284f89c0161f1b8ba5d&amp;type=3#UI_Scene01"/>
+    <ui:Image name="BackgroundImage" source="project://database/Assets/Free%20Galaxy%20Background/Galaxy%2001.png?fileID=2800000&amp;guid=e35de283f6d110b4bb164d04f6547746&amp;type=3#Galaxy 01" style="position: absolute; left: 0; top: 0; bottom: 0; right: 0;"/>
     <ui:Label text="0&#10;" enable-rich-text="true" name="ScoreText" style="position: absolute; height: 146px; width: 439px; top: 75px; left: 32px; font-size: 50px; color: rgb(255, 255, 255); -unity-text-outline-color: rgb(0, 0, 0);"/>
     <ui:Button text="Score&#10;" enabled="true" name="ScoreButton" class="ChangeToScene02Button" style="position: absolute; top: 37px; left: 27px; height: 43px; width: 148px; font-size: 40px; color: rgb(0, 0, 0);"/>
     <ui:Button text="Press to Start" name="bigButton" style="height: 127px; width: 335px; font-size: 50px; position: absolute; top: 55%; left: 50%; translate: -45% 53px;"/>

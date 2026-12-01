@@ -15,6 +15,10 @@ public class ShipMovement : MonoBehaviour
     [SerializeField] GameObject topBoundry, bottomBoundry, leftBoundry, rightBoundry;
 
     [SerializeField] GameObject weaponLocation, bullet;
+
+
+    //gamestate for lives
+    [SerializeField] GameState gameState;
     Vector2 moveDirection;
     void Awake()
     {
@@ -126,6 +130,8 @@ public class ShipMovement : MonoBehaviour
             collision.transform.tag == "Alien")
         {
             gameObject.SetActive(false);
+
+            gameState.lives -= 1;
         }
     }
 }
