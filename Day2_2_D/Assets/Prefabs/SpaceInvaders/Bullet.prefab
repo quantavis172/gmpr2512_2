@@ -47,6 +47,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a8f7f52f89a7b2e45b2156dc00e52695, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bullet
+  gameState: {fileID: 11400000, guid: c3b18c4f98419f440bad2c1325641b8c, type: 2}
 --- !u!50 &-5815380887803617859
 Rigidbody2D:
   serializedVersion: 5

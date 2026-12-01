@@ -5,10 +5,10 @@ public class Bullet : MonoBehaviour
 {
 
 
-   
-    
+
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-   
+    [SerializeField] GameState gameState; 
     void Start()
     {
 
@@ -25,6 +25,10 @@ public class Bullet : MonoBehaviour
         if (collision.gameObject.CompareTag("Alien"))
         {
             collision.gameObject.SetActive(false);
+
+
+            gameState.score += 10;
+
         }
         if (collision.gameObject.CompareTag("Barrier"))
         {

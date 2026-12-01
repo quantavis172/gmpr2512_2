@@ -20,7 +20,7 @@ public class ScoreForGameManager : MonoBehaviour
         UpdateScore();
     }
 
-    [SerializeField] Button _scoreButton;
+   // [SerializeField] Button _scoreButton;
   
     [SerializeField] Label _scoreText;
     [SerializeField] Label _livesText;
@@ -31,16 +31,16 @@ public class ScoreForGameManager : MonoBehaviour
     private void OnEnable()
     {
         VisualElement root = GetComponent<UIDocument>().rootVisualElement;
-        _scoreButton = root.Q<Button>("ScoreButton");
+     //   _scoreButton = root.Q<Button>("ScoreButton");
         _scoreText = root.Q<Label>("ScoreText");
         _livesText = root.Q<Label>("LivesText");
 
 
 
-        if (_scoreButton != null)
-        {
-            _scoreButton.clicked += IncrementScore;
-        }
+        //if (_scoreButton != null)
+        //{
+        //    _scoreButton.clicked += IncrementScore;
+        //}
 
         //if (_scoreText != null)
         //{
@@ -49,13 +49,13 @@ public class ScoreForGameManager : MonoBehaviour
         UpdateScore();
     }
 
-    private void OnDisable()
-    {
-        if (_scoreButton != null)
-        {
-            _scoreButton.clicked -= IncrementScore;
-        }
-    }
+    //private void OnDisable()
+    //{
+    //    if (_scoreButton != null)
+    //    {
+    //        _scoreButton.clicked -= IncrementScore;
+    //    }
+    //}
 
     void IncrementScore()
     {
