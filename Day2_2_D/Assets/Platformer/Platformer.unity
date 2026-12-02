@@ -758,14 +758,6 @@ MonoBehaviour:
     m_Processors: 
     m_Interactions: 
     m_SingletonActionBindings:
-    - m_Name: 
-      m_Id: 76c670e6-75e5-451d-90e2-dd4240f468f3
-      m_Path: 
-      m_Interactions: 
-      m_Processors: 
-      m_Groups: 
-      m_Action: Move
-      m_Flags: 0
     - m_Name: 2D Vector
       m_Id: 89e57450-9774-485e-b5c0-dc178e1f0063
       m_Path: 2DVector
@@ -776,7 +768,7 @@ MonoBehaviour:
       m_Flags: 4
     - m_Name: up
       m_Id: 2c80ffef-1038-483b-9b55-88cf650a51fc
-      m_Path: 
+      m_Path: <Keyboard>/w
       m_Interactions: 
       m_Processors: 
       m_Groups: 
@@ -784,7 +776,7 @@ MonoBehaviour:
       m_Flags: 8
     - m_Name: down
       m_Id: ba2fcee5-edee-47f3-81bc-9c0a3abac096
-      m_Path: 
+      m_Path: <Keyboard>/s
       m_Interactions: 
       m_Processors: 
       m_Groups: 
@@ -792,7 +784,7 @@ MonoBehaviour:
       m_Flags: 8
     - m_Name: left
       m_Id: 34a59b53-836c-4c5c-b4b2-5fe91f0c6554
-      m_Path: <Keyboard>/s
+      m_Path: <Keyboard>/a
       m_Interactions: 
       m_Processors: 
       m_Groups: 
@@ -827,7 +819,7 @@ MonoBehaviour:
   movementSpeed: 3
   jumpForce: 30
   velocityClamp: 3
-  grounded: 0
+  grounded: 1
 --- !u!50 &502072771
 Rigidbody2D:
   serializedVersion: 5
@@ -7490,7 +7482,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1169496078419787627, guid: 4d7195d8af513dc4aa6ce95b2005f8df, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -8.36722
+      value: -9.04
       objectReference: {fileID: 0}
     - target: {fileID: 1169496078419787627, guid: 4d7195d8af513dc4aa6ce95b2005f8df, type: 3}
       propertyPath: m_LocalPosition.y
