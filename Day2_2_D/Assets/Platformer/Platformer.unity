@@ -4017,6 +4017,13 @@ MonoBehaviour:
   jumpForce: 500
   velocityClamp: 3
   grounded: 1
+  bulletSpeed: 5
+  fireRate: 0.2
+  timeStamp: 0
+  ammo: 50
+  bullets: []
+  weaponLocation: {fileID: 1773864125}
+  bullet: {fileID: 0}
 --- !u!50 &502072771
 Rigidbody2D:
   serializedVersion: 5
@@ -12180,7 +12187,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1773864126}
   m_Layer: 12
-  m_Name: weaponLocation
+  m_Name: WeaponLocation
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

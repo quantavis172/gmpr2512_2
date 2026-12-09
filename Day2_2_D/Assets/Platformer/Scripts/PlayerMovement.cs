@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -9,6 +10,14 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] float movementSpeed = 3.0f, jumpForce = 30.0f, velocityClamp = 3.0f;
 
     [SerializeField] bool grounded;
+
+    //Player projectile
+    [SerializeField] float bulletSpeed = 5, fireRate = 0.2f, timeStamp;
+    [SerializeField] int ammo = 50;
+    [SerializeField] List<GameObject> bullets;
+    [SerializeField] GameObject weaponLocation, bullet;
+
+
 
     Vector2 moveDirection;
 
@@ -25,6 +34,16 @@ public class PlayerMovement : MonoBehaviour
         rbody = GetComponent<Rigidbody2D>();
 
         startPosition = transform.position;
+
+
+        //bullets
+        for (int i = 0; i < ammo; i++)
+        {
+            bullets.Add(Instantiate(bullet, Vector3.zero, Quaternion.identity));
+            bullets[i].SetActive(false);
+        }
+
+
 
 
     }
