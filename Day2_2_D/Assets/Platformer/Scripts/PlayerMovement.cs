@@ -19,6 +19,11 @@ public class PlayerMovement : MonoBehaviour
 
 
 
+
+
+
+
+
     Vector2 moveDirection;
 
     Rigidbody2D rbody;
@@ -67,6 +72,11 @@ public class PlayerMovement : MonoBehaviour
             rbody.AddForce(new Vector2(0, jumpForce));
             grounded = false;
         }
+
+
+
+
+
     }
 
     private void FixedUpdate()
@@ -87,12 +97,19 @@ public class PlayerMovement : MonoBehaviour
     {
         moveAction.Enable();
         jumpAction.Enable();
+
+        fireAction.Enable();
+
+        fireAction.performed += FireButtonPressed;
     }
 
     private void OnDisable()
     {
         moveAction.Disable();
         jumpAction.Disable();
+        fireAction.Disable();
+
+        fireAction.performed -= FireButtonPressed;
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
@@ -110,7 +127,38 @@ public class PlayerMovement : MonoBehaviour
 
 
     }
+    void FireButtonPressed(InputAction.CallbackContext context)
+    {
+        if (Time.time > timeStamp + fireRate)
+        {
+            timeStamp = Time.time;
 
+            bool found = false;
+
+            for (int i = 0; i < bullets.Count && !found; i++)
+            {
+                if (bullets[i].activeSelf == false)
+                {
+                    found = true;
+
+                    bullets[i].transform.position = weaponLocation.transform.position;
+                    bullets[i].transform.rotation = weaponLocation.transform.rotation;
+
+                    bullets[i].SetActive(true);
+
+                    float direction = transform.localScale.x;
+
+                    bullets[i].GetComponent<Rigidbody2D>().linearVelocity = Vector2.right * direction * bulletSpeed;
+
+
+
+
+                }
+              
+
+            }
+        }
+    }
 
 
 

@@ -9,6 +9,7 @@ TagManager:
   - Alien
   - ShipBullet
   - Barrier
+  - PlayerBullet
   layers:
   - Default
   - TransparentFX
