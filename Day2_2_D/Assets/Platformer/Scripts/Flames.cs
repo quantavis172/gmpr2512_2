@@ -16,30 +16,17 @@ public class Flames : MonoBehaviour
     void Update()
     {
         RaycastHit2D[] hit;
-        
 
-
-        hit = Physics2D.RaycastAll(transform.position, transform.right, 5.0f);
-       
+        hit = Physics2D.RaycastAll(transform.position, transform.right, 5.0f, mask);
 
         foreach (RaycastHit2D element in hit)
         {
-            element.transform.gameObject.BroadcastMessage("ResetPlayer", SendMessageOptions.DontRequireReceiver);
+            Debug.Log(element.transform.name);
+            if (element.transform.tag == "Player")
+            {
+                Debug.Log("player hit");
+                element.transform.gameObject.BroadcastMessage("ResetPlayer", SendMessageOptions.DontRequireReceiver);
+            }
         }
-
-
-
-
-
-
-       
-
-
-
-
-
-
-
-
     }
 }
