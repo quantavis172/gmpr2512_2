@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 
 public class PlayerMovement : MonoBehaviour
 {
-    [SerializeField] InputAction moveAction, jumpAction;
+    [SerializeField] InputAction moveAction, jumpAction, fireAction;
 
     [SerializeField] float movementSpeed = 3.0f, jumpForce = 30.0f, velocityClamp = 3.0f;
 
